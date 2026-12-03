@@ -1,29 +1,5 @@
 [
   {
-    "ts_iso": "2026-11-02T09:34:26+01:00",
-    "date": "02/11/2026",
-    "time": "09:34:26",
-    "updated": false,
-    "trigger": "schedule",
-    "changes": []
-  },
-  {
-    "ts_iso": "2026-11-02T19:48:38+01:00",
-    "date": "02/11/2026",
-    "time": "19:48:38",
-    "updated": false,
-    "trigger": "schedule",
-    "changes": []
-  },
-  {
-    "ts_iso": "2026-11-03T02:22:54+01:00",
-    "date": "03/11/2026",
-    "time": "02:22:54",
-    "updated": false,
-    "trigger": "schedule",
-    "changes": []
-  },
-  {
     "ts_iso": "2026-11-03T09:04:28+01:00",
     "date": "03/11/2026",
     "time": "09:04:28",
@@ -827,6 +803,14 @@
     "ts_iso": "2026-12-02T04:37:14+01:00",
     "date": "02/12/2026",
     "time": "04:37:14",
+    "updated": false,
+    "trigger": "schedule",
+    "changes": []
+  },
+  {
+    "ts_iso": "2026-12-03T04:04:58+01:00",
+    "date": "03/12/2026",
+    "time": "04:04:58",
     "updated": false,
     "trigger": "schedule",
     "changes": []
