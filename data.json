@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Porra Mundial 'Los Nanos' 2026",
-    "generated": "2026-12-16T22:28:03Z",
+    "generated": "2026-12-17T02:41:50Z",
     "update": {
       "timezone": "Europe/Madrid",
       "schedule_label": "Comprueba cada 5 min · actualiza durante los partidos",
@@ -11,9 +11,9 @@
       "next_update_iso": "2026-07-07T19:40",
       "next_update_time": "19:40",
       "next_update_date": "07/07/2026",
-      "last_checked_iso": "2026-12-16T23:28",
-      "last_checked_time": "23:28",
-      "last_checked_date": "16/12/2026"
+      "last_checked_iso": "2026-12-17T03:42",
+      "last_checked_time": "03:42",
+      "last_checked_date": "17/12/2026"
     },
     "players": [
       "JUANCHO",
@@ -221,6 +221,14 @@
       }
     ],
     "api_log": [
+      {
+        "ts_iso": "2026-12-17T03:42:27+01:00",
+        "date": "17/12/2026",
+        "time": "03:42:27",
+        "updated": false,
+        "trigger": "schedule",
+        "changes": []
+      },
       {
         "ts_iso": "2026-12-16T23:28:32+01:00",
         "date": "16/12/2026",
