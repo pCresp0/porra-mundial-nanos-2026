@@ -1,13 +1,5 @@
 [
   {
-    "ts_iso": "2026-11-19T17:55:16+01:00",
-    "date": "19/11/2026",
-    "time": "17:55:16",
-    "updated": false,
-    "trigger": "schedule",
-    "changes": []
-  },
-  {
     "ts_iso": "2026-11-20T00:20:40+01:00",
     "date": "20/11/2026",
     "time": "00:20:40",
@@ -635,6 +627,14 @@
     "ts_iso": "2026-12-19T14:42:47+01:00",
     "date": "19/12/2026",
     "time": "14:42:47",
+    "updated": false,
+    "trigger": "schedule",
+    "changes": []
+  },
+  {
+    "ts_iso": "2026-12-19T18:57:40+01:00",
+    "date": "19/12/2026",
+    "time": "18:57:40",
     "updated": false,
     "trigger": "schedule",
     "changes": []
