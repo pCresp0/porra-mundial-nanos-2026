@@ -774,5 +774,13 @@
     "updated": false,
     "trigger": "schedule",
     "changes": []
+  },
+  {
+    "ts_iso": "2027-01-01T23:57:33+01:00",
+    "date": "01/01/2027",
+    "time": "23:57:33",
+    "updated": false,
+    "trigger": "schedule",
+    "changes": []
   }
 ]
